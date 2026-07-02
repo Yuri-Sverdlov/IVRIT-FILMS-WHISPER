@@ -1,0 +1,33 @@
+# .gitignore для IVRIT-FILMS-WHISPER
+
+# API ключи
+.openrouter_key
+
+# Сырые медиафайлы (исходники с ивритом, не в репозиторий)
+*.mp4
+*.ts
+*.mkv
+*.avi
+
+# Сгенерированные аудиофайлы
+output/*.wav
+output/*.mp3
+
+# TTS модели (тяжёлые, скачиваются отдельно через piper-tts --download-voice)
+voices/*.onnx
+voices/*.json
+
+# Системное
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
